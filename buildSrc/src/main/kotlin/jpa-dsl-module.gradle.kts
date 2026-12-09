@@ -55,6 +55,10 @@ tasks.build {
     dependsOn(tasks.ktlintFormat, tasks.koverVerify)
 }
 
+ktlint {
+    version = "2.0.0"
+}
+
 configurations {
     testImplementation {
         exclude(group = "org.mockito", module = "mockito-core")
