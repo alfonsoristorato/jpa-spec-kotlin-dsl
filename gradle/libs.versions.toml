@@ -2,7 +2,7 @@
 [versions]
 archunit-junit6                 = "1.5.1"
 dokka                           = "2.3.1"
-flyway                          = "13.13.0"
+flyway                          = "13.14.0"
 gradle-ktlint                   = "15.0.1"
 gradle-nexus-publish-plugin     = "2.0.0"
 kotest                          = "6.2.7"
