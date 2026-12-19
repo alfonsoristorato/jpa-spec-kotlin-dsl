@@ -2,6 +2,7 @@ package io.github.alfonsoristorato.jpaspeckotlindsl.testfixtures.kotest
 
 import io.github.alfonsoristorato.jpaspeckotlindsl.testfixtures.util.GenericTestUtils
 import io.kotest.core.config.AbstractProjectConfig
+import io.kotest.core.config.OutputCapture
 import io.kotest.core.extensions.Extension
 import io.kotest.core.listeners.AfterSpecListener
 import io.kotest.core.spec.Spec
@@ -17,6 +18,8 @@ object KotestProjectConfig : AbstractProjectConfig() {
             SpringExtension(),
             DatabaseCleanerAfterSpecListener,
         )
+
+    override val outputCapture = OutputCapture.OnFailure
 }
 
 object DatabaseCleanerAfterSpecListener : AfterSpecListener {
